@@ -15,7 +15,7 @@ jobs:
         run: |
           pacman -Syu --noconfirm --needed \
             base-devel cmake ninja extra-cmake-modules \
-            qt6-base qt6-tools kf6-kio kf6-coreaddons git
+            qt6-base qt6-tools kio kcoreaddons nodejs git
 
       - uses: actions/checkout@v4
 
