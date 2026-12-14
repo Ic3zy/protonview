@@ -1,0 +1,33 @@
+{
+    "KDE-KIO-Protocols": {
+        "file": {
+            "Class": ":local",
+            "ExtraNames": [],
+            "Icon": "folder",
+            "deleteRecursive": true,
+            "deleting": true,
+            "input": "none",
+            "linking": true,
+            "listing": [
+                "Name",
+                "Type",
+                "Size",
+                "Date",
+                "AccessDate",
+                "Access",
+                "Owner",
+                "Group",
+                "Link"
+            ],
+            "makedir": true,
+            "maxInstances": 5,
+            "moving": true,
+            "opening": true,
+            "output": "filesystem",
+            "protocol": "file",
+            "reading": true,
+            "truncating": true,
+            "writing": true
+        }
+    }
+}
